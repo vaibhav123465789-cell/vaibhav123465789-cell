@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'M BCA STUDENT<br>I'M KAGGLE MASTER<br>I'M INJOY LIFE<br>I AM CODER STACK,DSA,<br>I am website developer<br>my language is java ,html , CSS,  PYTHON,<br>my basic knowledge is oops in C++,C ,JS<br>
+I'M BCA STUDENT<br>I'M KAGGLE MASTER<br>I'M INJOY LIFE<br> my basic knowledge in DSA,<br>I am website developer<br>my language is java ,html , CSS,  PYTHON,<br>my basic knowledge is oops in C++,C ,JS<br>
 
 
 # 💻 Tech Stack:
